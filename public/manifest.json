@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "LENS",
+  "description": "__MSG_description__",
+  "version": "0.1.5",
+  "minimum_chrome_version": "120",
+  "default_locale": "en",
+  "permissions": ["activeTab", "scripting", "storage"],
+  "host_permissions": ["https://www.youtube.com/*", "https://www.youtube-nocookie.com/*"],
+  "background": { "service_worker": "background.js", "type": "module" },
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/*", "https://www.youtube-nocookie.com/*"],
+      "js": ["youtube.js"],
+      "run_at": "document_idle",
+      "all_frames": true
+    }
+  ],
+  "action": {
+    "default_title": "__MSG_action__",
+    "default_popup": "popup.html",
+    "default_icon": { "16": "icons/lens-16.png", "32": "icons/lens-32.png" }
+  },
+  "options_ui": { "page": "settings.html", "open_in_tab": true },
+  "icons": {
+    "16": "icons/lens-16.png",
+    "32": "icons/lens-32.png",
+    "48": "icons/lens-48.png",
+    "128": "icons/lens-128.png"
+  }
+}

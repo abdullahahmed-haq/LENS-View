@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+  <defs>
+    <linearGradient id="sky" x2=".2" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#242c4f"/>
+      <stop offset=".52" stop-color="#827386"/>
+      <stop offset=".81" stop-color="#eeb48e"/>
+      <stop offset="1" stop-color="#f3cba8"/>
+    </linearGradient>
+    <linearGradient id="water" x2=".08" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#f3b08d"/>
+      <stop offset=".38" stop-color="#665e75"/>
+      <stop offset="1" stop-color="#242842"/>
+    </linearGradient>
+    <linearGradient id="ridge" x2=".6" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#33344e"/>
+      <stop offset="1" stop-color="#101726"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#ffdcad" stop-opacity=".72"/>
+      <stop offset="1" stop-color="#f9a889" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="texture">
+      <feTurbulence type="fractalNoise" baseFrequency=".58" numOctaves="3" seed="6"/>
+    </filter>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h960v540H0z"/>
+  <ellipse fill="url(#halo)" cx="711" cy="271" rx="265" ry="210"/>
+  <g fill="none" stroke-linecap="round">
+    <path d="M323 197q108 4 180 13t180 3m-160 10q73 2 126 9m-299 5q108 0 195 9m188-53q87-7 166 5" stroke="#f4b293" stroke-opacity=".3" stroke-width="3"/>
+    <path d="M58 172q94-5 184 5m410-19q55 1 112-4M384 183q59 1 101-5m325 56q38-2 118 2" stroke="#ffe1c1" stroke-opacity=".2"/>
+  </g>
+  <circle fill="#ffe7b6" cx="710" cy="290" r="23"/>
+  <path fill="url(#water)" d="M0 310h960v230H0z"/>
+  <path fill="#4f526c" d="M0 276l27-7 26 6 34-12 24 5 43-14 42 6 36 16 29 3 24 13 30 5 51 24-366 32z"/>
+  <path fill="#3d4059" d="M0 290l65-11 29 7 39-5 38 13 21-2 31 14 24 1 30 17 30 9-307 39z"/>
+  <g fill="none" stroke-linecap="round">
+    <path d="M650 318h117m-97 6 77-1m-84 10h112m-101 8 100-2m-124 11 137-2m-105 10 69 1m-104 8h148m-115 10 86-1m-141 15 164-3m-197 12 165 3m-54 22 110-1" stroke="#ffd5ac" stroke-opacity=".49" stroke-width="2"/>
+    <path d="M367 364q103 5 176 4m-211 13q88 2 150-4m351 1 102 1m-373 32q33 0 60 3m-113 11 91 4m216-1 109-2m-189 22q71 4 133 1M370 446q77 6 133 4" stroke="#e6a99b" stroke-opacity=".3"/>
+  </g>
+  <path fill="url(#ridge)" d="M0 319l50 1 49 10 45 20 37 10 39 23 51 10 44 23 53 13 54 29 40 17 51 43 22 22H0Z"/>
+  <path fill="#1a2335" d="m960 415-61 17-42 7-57 33-38 8-61 35-48 25h307Z"/>
+  <path fill="none" stroke="#a3797c" stroke-opacity=".42" stroke-width="2" d="M0 319l50 1 49 10 45 20 37 10 39 23 51 10 44 23 53 13 54 29M960 415l-61 17-42 7-57 33-38 8-61 35"/>
+  <path fill="#f9ceb4" opacity=".11" filter="url(#texture)" d="M0 0h960v540H0z"/>
+</svg>

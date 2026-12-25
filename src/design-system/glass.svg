@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" class="glass-filter" aria-hidden="true" focusable="false">
+  <defs>
+    <filter id="lens-glass-refraction" x="-32%" y="-32%" width="164%" height="164%"
+      primitiveUnits="objectBoundingBox" color-interpolation-filters="sRGB">
+      <feFlood flood-color="#800000" result="neutralX"/>
+      <feFlood x="-.32" width=".365" flood-color="#b40000" result="left"/>
+      <feFlood x=".955" width=".365" flood-color="#4b0000" result="right"/>
+      <feMerge result="horizontal">
+        <feMergeNode in="neutralX"/>
+        <feMergeNode in="left"/>
+        <feMergeNode in="right"/>
+      </feMerge>
+      <feFlood flood-color="#008000" result="neutralY"/>
+      <feFlood y="-.32" height=".48" flood-color="#00e200" result="top"/>
+      <feFlood y=".84" height=".48" flood-color="#001d00" result="bottom"/>
+      <feMerge result="vertical">
+        <feMergeNode in="neutralY"/>
+        <feMergeNode in="top"/>
+        <feMergeNode in="bottom"/>
+      </feMerge>
+      <feBlend in="horizontal" in2="vertical" mode="screen"/>
+      <feGaussianBlur stdDeviation=".011 .036" result="bevel"/>
+      <feDisplacementMap in="SourceGraphic" in2="bevel" scale="0" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+  </defs>
+</svg>

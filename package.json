@@ -1,0 +1,30 @@
+{
+  "name": "lens-chrome-extension",
+  "version": "0.1.5",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "tsc --noEmit && node scripts/check.mjs",
+    "test": "npm run build && node --test tests/*.test.mjs",
+    "playground": "npm run build && node scripts/serve.mjs",
+    "package": "npm run build && node scripts/package.mjs"
+  },
+  "dependencies": {
+    "@fontsource/ibm-plex-sans": "5.2.8",
+    "@fontsource/ibm-plex-sans-arabic": "5.3.0",
+    "lucide-static": "0.468.0",
+    "motion": "14.14.0"
+  },
+  "devDependencies": {
+    "@resvg/resvg-js": "2.6.2",
+    "@types/chrome": "0.3.9",
+    "axe-core": "4.14.1",
+    "esbuild": "0.28.2",
+    "playwright": "1.65.1",
+    "typescript": "5.9.3"
+  }
+}

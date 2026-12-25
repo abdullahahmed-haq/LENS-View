@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Coastal Light</title>
+<meta http-equiv="Content-Security-Policy" content="connect-src 'none'; font-src 'none'">
+<style>
+:root { color-scheme: light; font: 16px system-ui; color: #171b2e; background: #e7ebf5 }
+body { max-width: 1000px; margin: 30px auto; padding: 0 24px; }
+header { display: flex; align-items: baseline; justify-content: space-between; border-bottom: 1px solid #adb6cc; margin-bottom: 26px; }
+h1 { font-size: 26px; letter-spacing: -.025em; }
+video { display: block; width: min(75vw, 800px); background: #1b2738; border-radius: 8px; }
+.secondary { width: 180px; margin-top: 32px }
+#site-fullscreen-controls { display: none; position: fixed; left: 0; bottom: 0; width: 120px; height: 64px; background: #ff1444; z-index: 1; }
+:fullscreen #site-fullscreen-controls { display: block; }
+</style></head><body>
+<header><h1>Coastal Light</h1><span>Video fixture</span></header>
+<main>
+  <video id="primary" aria-label="Coastal Light · ضوء الساحل" playsinline preload="auto" style="border-radius: 8px;" src="fixture.webm"></video>
+  <video id="secondary" class="secondary" aria-label="Second angle" playsinline preload="metadata" src="fixture.webm"></video>
+</main>
+<button id="site-fullscreen-controls" type="button">Site playback</button>
+</body></html>

@@ -1,0 +1,32 @@
+export const viewerLayout = {
+  dockMax: 560,
+  compactThreshold: 440,
+  anchorMinimumWidth: 388,
+  visibleStageHeight: 180,
+  shortStageHeight: 240,
+  minimumStageGutter: 12,
+  maximumStageGutter: 64,
+  dockInset: 22,
+  viewportDockInset: 16,
+} as const;
+
+export const components = {
+  'dock-width': `${viewerLayout.dockMax}px`,
+  'dock-padding-inline': 'var(--s-4)',
+  'dock-padding-block': 'var(--s-3)',
+  'dock-elevation': '0 12px 32px var(--shadow)',
+  'menu-elevation': '0 6px 24px var(--shadow)',
+  'play-size': 'var(--s-12)',
+  'track-height': '5px',
+  'thumb-size': 'var(--s-4)',
+  'range-height': 'var(--s-8)',
+  'tip-offset': 'var(--s-2)',
+  'nav-width': '188px',
+  'popup-width': '380px',
+  'page-width': '920px',
+  'stage-black': '#020307',
+  'stage-margin': 'clamp(var(--s-3), 5vmin, var(--s-16))',
+  'stage-adjust': 'var(--s-8)',
+  'volume-width': '82px',
+  'time-width': '4ch',
+} as const;

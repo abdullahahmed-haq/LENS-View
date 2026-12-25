@@ -1,0 +1,16 @@
+# Interaction patterns
+
+**Purpose and scope** · Set behavior for pointer, keyboard, and native presentation.  
+**Version and status** · 1.0 · Active.  
+**Applicable standards** · WCAG 2.2 AA, WAI-ARIA APG, browser activation rules.  
+**Related** · [Motion](MOTION-SYSTEM.md), [components](COMPONENTS.md), [compatibility](../03-engineering/BROWSER-COMPATIBILITY.md).
+
+Click, Enter and Space activate native buttons. Press gives immediate local feedback. Keep hover supplemental, with the same action exposed on touch and keyboard. Double-click on the exposed theater video may request fullscreen. Outside theater the site retains double-click and context menus. A dock tooltip uses the localized control name, appears after a pause for pointer users, also triggers on focus, and can be dismissed with Escape. Close tooltip first, then any open options, then exit the viewer with the next Escape. Never hijack page shortcuts globally. Within the dock, focused buttons and ranges keep native keyboard behavior.
+
+The dock hides by default after 2.4 seconds of pointer inactivity whether the video is playing, paused, or ended. Pointer movement or a touch brings it back at its last position. Tab can reach the reveal button, which is visible on keyboard focus and on touch-only devices. Keyboard focus within the dock, an open options menu, an active pointer interaction, and an outstanding error keep the controls available. The playback setting can keep the dock visible throughout.
+
+On a wide dock with a hover-capable primary pointer, approaching Mute reveals the volume range. Moving from Mute to the range keeps it visible. Tab reveals it immediately and reaches the range for native arrow-key adjustment. Without hover the wide dock shows the range directly. The compact dock keeps the range in More.
+
+Drag from any edge or empty area of the dock. Buttons and ranges retain their native pointer actions. Choose Move playback controls from More to place the dock with a click or move it with the arrow keys in physical screen directions. Enter and Escape end placement. Clamp the dock to the viewport and keep the chosen position for the open viewer session. The options menu opens on the side with more space near the top edge. Preserve popup and settings scrolling, avoid timed disappearance of error recovery, and keep tab order predictable.
+
+The theater uses a dimmed backdrop with an explicit return action and pointer dismissal outside the video. Focus is contained while theater is active and restored on close where possible. If theater cannot safely open, provide an anchored control region and allow the page to remain interactive. Start fullscreen and PiP from direct user activation and report rejection politely. When LENS opens fullscreen, keep the same dock, placement, and visibility preference. Use an opaque backdrop behind the video to cover the page in the letterboxed areas. Clicking this backdrop keeps fullscreen active. The Fullscreen action becomes Exit fullscreen and returns to the viewer. Closing the viewer also exits its fullscreen session. Browser fullscreen and PiP keep their native exit paths. Present PiP availability based on capabilities and use the original video. Keep media playing or paused according to its own state when the viewer closes.
