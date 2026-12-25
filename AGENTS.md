@@ -2,7 +2,9 @@
 
 LENS is a bilingual (English/Arabic), local-first Chrome Manifest V3 extension (v0.1.5, Chrome 120+) for controlling the video already open on the page. It keeps the original `<video>` and site context, makes common playback actions immediately available, and reveals additional controls on demand. Stack: strict TypeScript, plain DOM and native controls, esbuild, Motion Mini, Lucide icons, bundled IBM Plex fonts; no runtime framework.
 
-Deeper guides: [Setup and commands](docs/05-development/SETUP-AND-COMMANDS.md) · [Project map](docs/05-development/PROJECT-MAP.md) · [Conventions](docs/05-development/CONVENTIONS.md) · [Testing and verification](docs/05-development/TESTING-AND-VERIFICATION.md) · [Documentation index](docs/README.md).
+Deeper guides: [Setup and commands](docs/05-development/SETUP-AND-COMMANDS.md) · [Project map](docs/05-development/PROJECT-MAP.md) · [Conventions](docs/05-development/CONVENTIONS.md) · [Testing and verification](docs/05-development/TESTING-AND-VERIFICATION.md) · [GitHub workflow](docs/05-development/GITHUB-WORKFLOW.md) · [Documentation index](docs/README.md).
+
+Before any commit, push, merge, tag, or Release, follow the [GitHub workflow](docs/05-development/GITHUB-WORKFLOW.md): push code changes on a topic branch without merging, include a change note, wait for explicit owner approval, merge clean code into `main`, and only then publish a ZIP in Releases.
 
 ## Setup and commands
 
@@ -54,6 +56,7 @@ Do:
 - Keep playback code out of scans: `content.js` handles discovery; `viewer.js` is injected only for the selected document. Respect payload budgets: ≤ 300 KiB total excluding `THIRD-PARTY-NOTICES.txt`, `content.js` ≤ 8 KiB, `content.js` + `viewer.js` ≤ 70 KiB.
 - Measure against [Performance](docs/03-engineering/PERFORMANCE.md), clean up on close or detach, and use [Testing Standards](docs/03-engineering/TESTING-STANDARDS.md) for automated and browser coverage.
 - Routine changes (reusing tokens/components, fixing defects, adding localized labels) can proceed autonomously. Design-system evolution needs rationale, specification updates, and regression evidence. Foundational brand, font, icon, material, color, motion, and interaction changes require explicit owner approval.
+- Follow the [GitHub workflow](docs/05-development/GITHUB-WORKFLOW.md): push each code change on a topic branch with a change note and wait for owner approval before merging into `main` or creating a Release.
 - A change is done after verification, bilingual review, documentation synchronization, and decision logging where applicable. State any browser or accessibility checks still pending.
 
 Don't:
